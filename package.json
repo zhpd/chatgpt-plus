@@ -94,5 +94,8 @@
     "hooks": {
       "commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
     }
+  },
+  "optionalDependencies": {
+    "longmemory": "^2.1.6"
   }
 }
